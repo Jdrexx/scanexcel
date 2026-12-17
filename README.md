@@ -4,6 +4,8 @@
 
 Turn scanned documents, receipts, handwritten notes, and pasted text into reviewed spreadsheet rows.
 
+[PaperTrail](https://github.com/Jdrexx/papertrail#readme) combines ScanExcel, ArchPlanReview, and Knowledge Assistant in one local document app.
+
 ![scanexcel-demo](screenshots/scanexcel-demo.png)
 
 ## Why this project exists
